@@ -6,6 +6,7 @@
       {
         "batch": "CSAI 2",
         "schedule": [
+          { "day": "MON", "slot_id": 3, "course_code": "CAMTC305", "room_id": "5116", "instructor": "Maths Dept", "type": "THEORY" },
           { "day": "MON", "slot_id": 5, "course_code": "CACSC304", "room_id": "5116", "instructor": "Durgesh Tiwari (TRF)", "type": "THEORY" },
           { "day": "MON", "slot_id": 6, "course_code": "CACSC302", "room_id": "5116", "instructor": "Prof. Sushama Nagpal", "type": "THEORY" },
           { "day": "MON", "slot_id": 9, "course_code": "CACSC301", "room_id": "5012", "instructor": "Dr. Veenu", "type": "LAB" },

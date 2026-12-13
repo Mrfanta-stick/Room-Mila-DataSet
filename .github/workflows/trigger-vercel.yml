@@ -2,9 +2,12 @@ name: Trigger Vercel Rebuild
 
 on:
   push:
-    branches: [main]
+    branches:
+      - main
     paths:
-      - ["*.json"]
+      - "rooms.json"
+      - "timeslot.json"
+      - "master_timetable.json"
 
 jobs:
   deploy:

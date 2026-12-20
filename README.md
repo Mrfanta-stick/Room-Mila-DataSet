@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./public/readme-banner.svg" alt="Room Mila? — NSUT Dwarka free-room finder banner" width="100%" />
+  <img src="./readme-banner.svg" alt="Room Mila? — NSUT Dwarka free-room finder banner" width="100%" />
 </p>
 
 # Room Mila?

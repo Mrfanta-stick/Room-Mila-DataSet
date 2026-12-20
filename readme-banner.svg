@@ -1,0 +1,192 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="banner-bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111642" />
+      <stop offset="100%" stop-color="#161E4D" />
+    </linearGradient>
+
+    <radialGradient id="nsut-dome-glow" cx="50%" cy="48%" r="46%" fx="50%" fy="48%">
+      <stop offset="0%" stop-color="#F27462" stop-opacity="0.26" />
+      <stop offset="55%" stop-color="#3B479C" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#111642" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="rm-bg" x1="12" y1="8" x2="96" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6806E" />
+      <stop offset="100%" stop-color="#D94F3D" />
+    </linearGradient>
+
+    <linearGradient id="rm-door" x1="42" y1="34" x2="56" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6806E" />
+      <stop offset="100%" stop-color="#DF5846" />
+    </linearGradient>
+
+    <linearGradient id="nsut-brick" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F27462" />
+      <stop offset="100%" stop-color="#D15544" />
+    </linearGradient>
+
+    <linearGradient id="nsut-wing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#263078" />
+      <stop offset="100%" stop-color="#1A2159" />
+    </linearGradient>
+
+    <linearGradient id="nsut-pavilion" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2E3888" />
+      <stop offset="100%" stop-color="#1C2460" />
+    </linearGradient>
+
+    <linearGradient id="nsut-ground-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4652A8" stop-opacity="0" />
+      <stop offset="15%" stop-color="#4652A8" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#F9A89B" stop-opacity="0.6" />
+      <stop offset="85%" stop-color="#4652A8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#4652A8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Banner Surface -->
+  <rect width="1200" height="320" rx="28" fill="url(#banner-bg)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="27.25" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5" />
+
+  <!-- Subtle Left Coral Accent Bar -->
+  <rect x="52" y="72" width="4" height="176" rx="2" fill="#F27462" fill-opacity="0.85" />
+
+  <!-- App Logo Mark -->
+  <g transform="translate(80, 68) scale(0.72)">
+    <rect width="108" height="108" rx="26" fill="url(#rm-bg)" />
+    <path d="M26 2H82C95.2548 2 106 12.7452 106 26V29C106 15.7452 95.2548 5 82 5H26C12.7452 5 2 15.7452 2 29V26C2 12.7452 12.7452 2 26 2Z" fill="#FFFFFF" fill-opacity="0.18" />
+    <path d="M54 21C39.6406 21 28 32.6406 28 47C28 63.2 46.6 78.6 52.05 83.4C53.17 84.38 54.83 84.38 55.95 83.4C61.4 78.6 80 63.2 80 47C80 32.6406 68.3594 21 54 21Z" fill="#FFFBF9" />
+    <path d="M42 62V45C42 38.3726 47.3726 33 54 33C60.6274 33 66 38.3726 66 45V62H42Z" fill="#111642" />
+    <path d="M55 58.2L66 62H42L55 58.2Z" fill="#F9A89B" fill-opacity="0.5" />
+    <path d="M42 62V45C42 39.2 46.1 34.4 51.6 33.25L55 35.8V58.4L42 62Z" fill="url(#rm-door)" />
+    <circle cx="51.2" cy="48.5" r="1.9" fill="#FFFBF9" />
+  </g>
+
+  <!-- Brand Header Copy -->
+  <text x="174" y="96" fill="#F9A89B" font-size="14" font-weight="600" letter-spacing="0.06em" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">NSUT DWARKA  ·  WEB APP &amp; PWA</text>
+  <text x="174" y="140" fill="#FFFFFF" font-size="44" font-weight="700" letter-spacing="-0.02em" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">Room Mila?</text>
+
+  <text x="80" y="196" fill="#D9E0FF" font-size="18" font-weight="400" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">Free classroom finder, batch and faculty timetables, and verified</text>
+  <text x="80" y="222" fill="#D9E0FF" font-size="18" font-weight="400" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">live classroom cancellations and bookings for NSUT Dwarka.</text>
+
+  <!-- Technical Summary Footer Line -->
+  <text x="80" y="264" fill="#9FA9DB" font-size="13" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">React 19  ·  TypeScript  ·  Vite PWA  ·  Firebase Auth (@nsut.ac.in)  ·  Firestore</text>
+
+  <!-- NSUT Campus Architectural Illustration (Right Side) -->
+  <g transform="translate(658, 36) scale(1.32)">
+    <ellipse cx="190" cy="96" rx="164" ry="82" fill="url(#nsut-dome-glow)" />
+
+    <path d="M84 156 A106 106 0 0 1 296 156" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1" stroke-dasharray="3 4" />
+    <path d="M118 156 A72 72 0 0 1 262 156" stroke="#F9A89B" stroke-opacity="0.14" stroke-width="1" />
+
+    <!-- Callouts -->
+    <g opacity="0.78">
+      <line x1="78" y1="55" x2="78" y2="77" stroke="#9CA6DF" stroke-width="0.9" stroke-dasharray="2 2" />
+      <circle cx="78" cy="54" r="2" fill="#F27462" />
+      <text x="78" y="46" text-anchor="middle" fill="#C9D0F5" font-size="7.5" font-weight="600" letter-spacing="0.12em" font-family="ui-sans-serif, system-ui, sans-serif">BLOCK 5</text>
+
+      <line x1="302" y1="55" x2="302" y2="77" stroke="#9CA6DF" stroke-width="0.9" stroke-dasharray="2 2" />
+      <circle cx="302" cy="54" r="2" fill="#F27462" />
+      <text x="302" y="46" text-anchor="middle" fill="#C9D0F5" font-size="7.5" font-weight="600" letter-spacing="0.12em" font-family="ui-sans-serif, system-ui, sans-serif">BLOCK 8A</text>
+    </g>
+
+    <!-- Trees -->
+    <circle cx="24" cy="128" r="16" fill="#1B235E" />
+    <circle cx="36" cy="136" r="12" fill="#232D72" />
+    <line x1="24" y1="142" x2="24" y2="156" stroke="#3E4998" stroke-width="1.8" stroke-linecap="round" />
+
+    <circle cx="356" cy="128" r="16" fill="#1B235E" />
+    <circle cx="344" cy="136" r="12" fill="#232D72" />
+    <line x1="356" y1="142" x2="356" y2="156" stroke="#3E4998" stroke-width="1.8" stroke-linecap="round" />
+
+    <!-- Left Wing (Block 5) -->
+    <rect x="36" y="84" width="84" height="72" rx="2" fill="url(#nsut-wing)" stroke="#4854A8" stroke-width="1" />
+    <rect x="33" y="80" width="90" height="5" rx="1.5" fill="url(#nsut-brick)" />
+    <rect x="36" y="112" width="84" height="2.5" fill="#F27462" fill-opacity="0.45" />
+    <path d="M84 156V138C84 134 94 134 94 138V156Z" fill="#111642" />
+    <path d="M101 156V138C101 134 111 134 111 138V156Z" fill="#111642" />
+    <rect x="46" y="96" width="10" height="12" rx="1.5" fill="#FDE2DC" fill-opacity="0.92" stroke="#F27462" stroke-width="0.9" />
+    <rect x="64" y="96" width="10" height="12" rx="1.5" fill="#141A4C" stroke="#3C4794" stroke-width="0.9" />
+    <rect x="82" y="96" width="10" height="12" rx="1.5" fill="#FDE2DC" fill-opacity="0.92" stroke="#F27462" stroke-width="0.9" />
+    <rect x="100" y="96" width="10" height="12" rx="1.5" fill="#141A4C" stroke="#3C4794" stroke-width="0.9" />
+    <rect x="46" y="120" width="10" height="12" rx="1.5" fill="#FDE2DC" fill-opacity="0.92" stroke="#F27462" stroke-width="0.9" />
+    <rect x="64" y="120" width="10" height="12" rx="1.5" fill="#141A4C" stroke="#3C4794" stroke-width="0.9" />
+    <path d="M46 156V141C46 138 56 138 56 141V156Z" fill="#141A4C" />
+    <path d="M64 156V141C64 138 74 138 74 141V156Z" fill="#141A4C" />
+
+    <!-- Right Wing (Block 8A) -->
+    <rect x="260" y="84" width="84" height="72" rx="2" fill="url(#nsut-wing)" stroke="#4854A8" stroke-width="1" />
+    <rect x="257" y="80" width="90" height="5" rx="1.5" fill="url(#nsut-brick)" />
+    <rect x="260" y="112" width="84" height="2.5" fill="#F27462" fill-opacity="0.45" />
+    <rect x="266" y="96" width="10" height="12" rx="1.5" fill="#141A4C" stroke="#3C4794" stroke-width="0.9" />
+    <rect x="284" y="96" width="10" height="12" rx="1.5" fill="#FDE2DC" fill-opacity="0.92" stroke="#F27462" stroke-width="0.9" />
+    <rect x="302" y="96" width="10" height="12" rx="1.5" fill="#141A4C" stroke="#3C4794" stroke-width="0.9" />
+    <rect x="320" y="96" width="10" height="12" rx="1.5" fill="#FDE2DC" fill-opacity="0.92" stroke="#F27462" stroke-width="0.9" />
+    <rect x="302" y="120" width="10" height="12" rx="1.5" fill="#141A4C" stroke="#3C4794" stroke-width="0.9" />
+    <rect x="320" y="120" width="10" height="12" rx="1.5" fill="#FDE2DC" fill-opacity="0.92" stroke="#F27462" stroke-width="0.9" />
+    <path d="M269 156V138C269 134 279 134 279 138V156Z" fill="#111642" />
+    <path d="M286 156V138C286 134 296 134 296 138V156Z" fill="#111642" />
+    <path d="M306 156V141C306 138 316 138 316 141V156Z" fill="#141A4C" />
+    <path d="M324 156V141C324 138 334 138 334 141V156Z" fill="#141A4C" />
+
+    <!-- Walkways -->
+    <rect x="120" y="96" width="24" height="60" fill="#1D2562" stroke="#3E4998" stroke-width="0.9" />
+    <path d="M126 156V134C126 129 138 129 138 134V156Z" fill="#111642" />
+    <rect x="127" y="105" width="10" height="13" rx="5" fill="#F9A89B" fill-opacity="0.28" stroke="#F9A89B" stroke-opacity="0.6" stroke-width="0.9" />
+
+    <rect x="236" y="96" width="24" height="60" fill="#1D2562" stroke="#3E4998" stroke-width="0.9" />
+    <path d="M242 156V134C242 129 254 129 254 134V156Z" fill="#111642" />
+    <rect x="243" y="105" width="10" height="13" rx="5" fill="#F9A89B" fill-opacity="0.28" stroke="#F9A89B" stroke-opacity="0.6" stroke-width="0.9" />
+
+    <!-- Central NSUT Block -->
+    <line x1="190" y1="14" x2="190" y2="34" stroke="#F8EFEA" stroke-width="1.4" stroke-linecap="round" />
+    <path d="M190 15.5L205 19L190 23Z" fill="#F27462" />
+    <path d="M167 52C167 39 177.5 32 190 32C202.5 32 213 39 213 52Z" fill="url(#nsut-brick)" />
+    <path d="M190 32V52M178 35C176 41 175 47 175 52M202 35C204 41 205 47 205 52" stroke="#FDE2DC" stroke-opacity="0.35" stroke-width="0.9" />
+    <rect x="162" y="52" width="56" height="11" rx="1.5" fill="#263078" stroke="#F9A89B" stroke-opacity="0.5" stroke-width="0.9" />
+    <circle cx="190" cy="57.5" r="3.8" fill="#FDE2DC" stroke="#F27462" stroke-width="1" />
+    <rect x="144" y="74" width="92" height="82" fill="url(#nsut-pavilion)" stroke="#5966BE" stroke-width="1.1" />
+    <path d="M138 74L190 61L242 74H138Z" fill="#212B6E" stroke="#F27462" stroke-width="1.3" stroke-linejoin="round" />
+    <rect x="141" y="74" width="98" height="14" fill="#181F57" />
+    <rect x="141" y="74" width="98" height="1.8" fill="#F27462" />
+    <text x="190" y="84" text-anchor="middle" fill="#F8EFEA" font-size="8.5" font-weight="700" letter-spacing="0.28em" font-family="ui-sans-serif, system-ui, sans-serif">NSUT</text>
+    <rect x="152" y="88" width="76" height="68" fill="#121849" />
+    <path d="M178 156V118C178 110 202 110 202 118V156Z" fill="#1B235E" stroke="#F27462" stroke-width="1.2" />
+    <path d="M183 156V124C183 119 197 119 197 124V156Z" fill="#FDE2DC" fill-opacity="0.16" />
+    <path d="M181 118C181 113 199 113 199 118" stroke="#F9A89B" stroke-width="1" stroke-opacity="0.8" />
+
+    <!-- Columns -->
+    <g>
+      <rect x="153" y="88" width="6" height="68" fill="#F8EFEA" fill-opacity="0.9" />
+      <rect x="151.5" y="88" width="9" height="3" rx="0.8" fill="#F9A89B" />
+      <rect x="151.5" y="153" width="9" height="3" rx="0.8" fill="#C7CFF2" />
+
+      <rect x="166" y="88" width="6" height="68" fill="#F8EFEA" fill-opacity="0.9" />
+      <rect x="164.5" y="88" width="9" height="3" rx="0.8" fill="#F9A89B" />
+      <rect x="164.5" y="153" width="9" height="3" rx="0.8" fill="#C7CFF2" />
+
+      <rect x="208" y="88" width="6" height="68" fill="#F8EFEA" fill-opacity="0.9" />
+      <rect x="206.5" y="88" width="9" height="3" rx="0.8" fill="#F9A89B" />
+      <rect x="206.5" y="153" width="9" height="3" rx="0.8" fill="#C7CFF2" />
+
+      <rect x="221" y="88" width="6" height="68" fill="#F8EFEA" fill-opacity="0.9" />
+      <rect x="219.5" y="88" width="9" height="3" rx="0.8" fill="#F9A89B" />
+      <rect x="219.5" y="153" width="9" height="3" rx="0.8" fill="#C7CFF2" />
+    </g>
+
+    <rect x="166" y="152" width="48" height="3.5" rx="1" fill="#C7CFF2" />
+    <rect x="160" y="155.5" width="60" height="3.5" rx="1" fill="#9FA9DB" />
+
+    <!-- Foreground Courtyard -->
+    <rect x="12" y="156" width="356" height="1.6" fill="url(#nsut-ground-fade)" />
+    <ellipse cx="190" cy="170" rx="44" ry="7.5" fill="#1B2464" stroke="#6F7CD0" stroke-width="1" />
+    <ellipse cx="190" cy="170" rx="28" ry="4" fill="#F27462" fill-opacity="0.16" />
+    <path d="M190 169C190 161 182 159 177 166" stroke="#F9A89B" stroke-width="1.1" stroke-linecap="round" />
+    <path d="M190 169C190 161 198 159 203 166" stroke="#F9A89B" stroke-width="1.1" stroke-linecap="round" />
+    <path d="M190 169V159" stroke="#FDE2DC" stroke-width="1.2" stroke-linecap="round" />
+    <circle cx="190" cy="158" r="1.4" fill="#FDE2DC" />
+    <line x1="78" y1="170" x2="132" y2="170" stroke="#4652A8" stroke-opacity="0.45" stroke-width="1" stroke-linecap="round" />
+    <line x1="248" y1="170" x2="302" y2="170" stroke="#4652A8" stroke-opacity="0.45" stroke-width="1" stroke-linecap="round" />
+  </g>
+</svg>
